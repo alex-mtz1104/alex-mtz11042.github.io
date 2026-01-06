@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Digital - CECyTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabecera con navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html" class="active">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html">Química</a></li>
+                    <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 1</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la materia -->
+    <main class="container">
+        <section class="materia-header">
+            <h1>Cultura Digital</h1>
+            <p class="materia-subtitle">Exploración del impacto de la tecnología en la sociedad, comunicación y vida cotidiana en la era digital.</p>
+        </section>
+
+        <!-- Navegación rápida por temas -->
+        <section class="temas-rapidos">
+            <h2><i class="fas fa-bolt"></i> Acceso Rápido a Temas</h2>
+            <div class="temas-grid">
+                <a href="#introduccion-digital" class="tema-rapido">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Introducción</span>
+                </a>
+                <a href="#redes-sociales" class="tema-rapido">
+                    <i class="fas fa-hashtag"></i>
+                    <span>Redes Sociales</span>
+                </a>
+                <a href="#ciudadania-digital" class="tema-rapido">
+                    <i class="fas fa-user-shield"></i>
+                    <span>Ciudadanía Digital</span>
+                </a>
+                <a href="#seguridad-informatica" class="tema-rapido">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Seguridad Informática</span>
+                </a>
+                <a href="#herramientas-digitales" class="tema-rapido">
+                    <i class="fas fa-tools"></i>
+                    <span>Herramientas Digitales</span>
+                </a>
+                <a href="#emprendimiento-digital" class="tema-rapido">
+                    <i class="fas fa-rocket"></i>
+                    <span>Emprendimiento Digital</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Temas Principales con enlaces internos -->
+        <section class="content-section">
+            <h2>Temas Principales</h2>
+            
+            <div class="temas-lista">
+                <!-- Introducción -->
+                <div class="tema-item" id="introduccion-digital">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-globe"></i> Introducción a la Cultura Digital</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la Cultura Digital?</h4>
+                            <p>La cultura digital se refiere a las prácticas, creencias, valores y formas de interacción que han surgido como resultado de la adopción y uso de tecnologías digitales en la sociedad contemporánea.</p>
+                            
+                            <h4>Características principales:</h4>
+                            <ul>
+                                <li><strong>Conectividad:</strong> Acceso permanente a redes de comunicación</li>
+                                <li><strong>Inmediatez:</strong> Comunicación y acceso a información en tiempo real</li>
+                                <li><strong>Colaboración:</strong> Trabajo conjunto a través de plataformas digitales</li>
+                                <li><strong>Multimedialidad:</strong> Integración de texto, audio, video e imágenes</li>
+                                <li><strong>Interactividad:</strong> Participación activa de los usuarios</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos adicionales:</h4>
+                                <a href="https://es.wikipedia.org/wiki/Cultura_digital" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Más información en Wikipedia
+                                </a>
+                                <!-- Espacio para imagen relacionada -->
+                                <div class="tema-imagen">
+                                    <img src="trabajo_cultura.jpeg" alt="Cultura Digital">
+                                    <p class="imagen-desc"> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Redes Sociales -->
+                <div class="tema-item" id="redes-sociales">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-hashtag"></i> Redes Sociales y Comunicación Digital</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Impacto de las redes sociales:</h4>
+                            <p>Las redes sociales han transformado radicalmente la forma en que nos comunicamos, compartimos información y construimos relaciones personales y profesionales.</p>
+                            
+                            <h4>Principales plataformas:</h4>
+                            <ul>
+                                <li><strong>Facebook:</strong> Red social generalista más popular</li>
+                                <li><strong>Instagram:</strong> Plataforma visual para fotos y videos</li>
+                                <li><strong>TikTok:</strong> Red social de videos cortos</li>
+                                <li><strong>Twitter/X:</strong> Microblogging y noticias en tiempo real</li>
+                                <li><strong>LinkedIn:</strong> Red social profesional</li>
+                                <li><strong>WhatsApp:</strong> Mensajería instantánea</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Trabajo realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Análisis comparativo de redes sociales</h5>
+                                    <p>Investigación sobre el uso y características de diferentes plataformas sociales.</p>
+                                    <!--foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="trabajo_cultura2.jpeg" alt="Trabajo cultura digital">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ciudadanía Digital -->
+                <div class="tema-item" id="ciudadania-digital">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-user-shield"></i> Ciudadanía Digital y Ética en Internet</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la ciudadanía digital?</h4>
+                            <p>La ciudadanía digital se refiere a las normas de comportamiento apropiado y responsable respecto al uso de la tecnología, incluyendo derechos, responsabilidades y participación en comunidades digitales.</p>
+                            
+                            <h4>Principios de la ciudadanía digital:</h4>
+                            <ul>
+                                <li><strong>Respeto:</strong> Tratar a otros con respeto en línea</li>
+                                <li><strong>Educación:</strong> Aprender sobre tecnología y su uso adecuado</li>
+                                <li><strong>Protección:</strong> Cuidar la información personal y la de otros</li>
+                                <li><strong>Responsabilidad:</strong> Asumir consecuencias de las acciones digitales</li>
+                                <li><strong>Derechos:</strong> Conocer y ejercer derechos digitales</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos de estudio:</h4>
+                                <a href="https://www.gob.mx/ciudadaniadigital" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Ciudadanía Digital - Gobierno de México
+                                </a>
+                                <a href="https://www.unicef.org/mexico/ciudadan%C3%ADa-digital" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> UNICEF - Ciudadanía Digital
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seguridad Informática -->
+                <div class="tema-item" id="seguridad-informatica">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-shield-alt"></i> Seguridad Informática y Protección de Datos</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Importancia de la seguridad digital:</h4>
+                            <p>En un mundo cada vez más conectado, proteger nuestra información personal y digital se ha convertido en una necesidad fundamental para prevenir fraudes, robos de identidad y otros delitos cibernéticos.</p>
+                            
+                            <h4>Medidas básicas de seguridad:</h4>
+                            <ul>
+                                <li><strong>Contraseñas seguras:</strong> Usar combinaciones complejas y únicas</li>
+                                <li><strong>Autenticación en dos pasos:</strong> Añadir capa extra de seguridad</li>
+                                <li><strong>Actualizaciones:</strong> Mantener software y sistemas actualizados</li>
+                                <li><strong>Copia de seguridad:</strong> Respaldo regular de información importante</li>
+                                <li><strong>Phishing:</strong> Reconocer y evitar correos y enlaces fraudulentos</li>
+                            </ul>
+
+                <!-- Herramientas Digitales -->
+                <div class="tema-item" id="herramientas-digitales">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-tools"></i> Herramientas Digitales para el Aprendizaje</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Herramientas esenciales:</h4>
+                            <p>Existen numerosas herramientas digitales que facilitan el proceso de aprendizaje, la colaboración y la productividad en el entorno educativo y profesional.</p>
+                            
+                            <h4>Categorías de herramientas:</h4>
+                            <ul>
+                                <li><strong>Colaboración:</strong> Google Workspace, Microsoft Teams, Slack</li>
+                                <li><strong>Gestión de proyectos:</strong> Trello, Asana, Notion</li>
+                                <li><strong>Comunicación:</strong> Zoom, Google Meet, Discord</li>
+                                <li><strong>Creatividad:</strong> Canva, Adobe Creative Cloud, Figma</li>
+                                <li><strong>Organización:</strong> Evernote, OneNote, Todoist</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Creación de presentación interactiva con herramientas digitales</h5>
+                                    <p>Uso combinado de Canva, Google Slides y herramientas multimedia para crear presentaciones educativas.</p>
+                                    <!-- foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="trabajo_cultura3.jpeg" alt="Proyecto herramientas digitales">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emprendimiento Digital -->
+                <div class="tema-item" id="emprendimiento-digital">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-rocket"></i> Emprendimiento Digital y Economía 4.0</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Oportunidades en el mundo digital:</h4>
+                            <p>Internet ha democratizado el acceso al mercado, permitiendo que emprendedores y pequeñas empresas compitan a nivel global con recursos limitados.</p>
+                            
+                            <h4>Modelos de negocio digital:</h4>
+                            <ul>
+                                <li><strong>E-commerce:</strong> Tiendas en línea y marketplaces</li>
+                                <li><strong>Marketing digital:</strong> Publicidad en redes sociales y SEO</li>
+                                <li><strong>Contenido digital:</strong> Blogs, podcasts, cursos en línea</li>
+                                <li><strong>Aplicaciones móviles:</strong> Desarrollo de software para dispositivos</li>
+                                <li><strong>Servicios digitales:</strong> Consultoría, diseño, desarrollo web</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Para aprender más:</h4>
+                                <a href="https://www.canva.com/" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Canva - Diseño gráfico
+                                </a>
+                                <a href="https://learndigital.withgoogle.com/activate" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Google Activate - Cursos gratuitos
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de recursos adicionales -->
+        <section class="external-links">
+            <h2>Recursos Adicionales y Enlaces Externos</h2>
+            <div class="content-card">
+                <h3><i class="fas fa-external-link-alt"></i> Fuentes de Información Confiables</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.inegi.org.mx/temas/cultura_digital/" target="_blank">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>INEGI - Cultura Digital en México</span>
+                        </a>
+                        <p>Estadísticas oficiales sobre el uso de tecnología y cultura digital en México.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.gob.mx/ciudadaniadigital" target="_blank">
+                            <i class="fas fa-user-shield"></i>
+                            <span>Ciudadanía Digital - Gobierno de México</span>
+                        </a>
+                        <p>Recursos y guías para una navegación segura y responsable en internet.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.digitalskillsglobal.com/es/" target="_blank">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Digital Skills Global</span>
+                        </a>
+                        <p>Plataforma para desarrollar habilidades digitales esenciales.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.cyberwise.org/" target="_blank">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Cyberwise - Seguridad Digital</span>
+                        </a>
+                        <p>Recursos educativos sobre seguridad digital y ciudadanía en línea.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Cuestionario de evaluación -->
+<section class="quiz-section">
+    <h3><i class="fas fa-question-circle"></i> Cuestionario de Cultura Digital (20 preguntas)</h3>
+    <form class="quiz-cultura" id="quiz-cultura">
+        <!-- 1 -->
+        <div class="question">
+            <p>1. ¿Qué es la brecha digital?</p>
+            <div class="options">
+                <label><input type="radio" name="p1" value="a"> La diferencia en acceso a tecnología entre grupos sociales</label>
+                <label><input type="radio" name="p1" value="b"> Un tipo de virus informático</label>
+                <label><input type="radio" name="p1" value="c"> Una aplicación para medir velocidad de internet</label>
+            </div>
+        </div>
+        
+        <!-- 2 -->
+        <div class="question">
+            <p>2. ¿Qué significa el término "phishing"?</p>
+            <div class="options">
+                <label><input type="radio" name="p2" value="a"> Un deporte acuático</label>
+                <label><input type="radio" name="p2" value="b"> Suplantación de identidad para obtener información confidencial</label>
+                <label><input type="radio" name="p2" value="c"> Un tipo de fotografía digital</label>
+            </div>
+        </div>
+        
+        <!-- 3 -->
+        <div class="question">
+            <p>3. ¿Cuál es el objetivo principal de la ciudadanía digital?</p>
+            <div class="options">
+                <label><input type="radio" name="p3" value="a"> Comprar más dispositivos electrónicos</label>
+                <label><input type="radio" name="p3" value="b"> Promover el uso responsable y ético de la tecnología</label>
+                <label><input type="radio" name="p3" value="c"> Aprender a programar</label>
+            </div>
+        </div>
+        
+        <!-- 4 -->
+        <div class="question">
+            <p>4. ¿Qué significa "SEO"?</p>
+            <div class="options">
+                <label><input type="radio" name="p4" value="a"> Sistema Electrónico Organizado</label>
+                <label><input type="radio" name="p4" value="b"> Search Engine Optimization (Optimización para Motores de Búsqueda)</label>
+                <label><input type="radio" name="p4" value="c"> Software Empresarial Online</label>
+            </div>
+        </div>
+        
+        <!-- 5 -->
+        <div class="question">
+            <p>5. ¿Qué es una "cookie" en internet?</p>
+            <div class="options">
+                <label><input type="radio" name="p5" value="a"> Un tipo de galleta virtual</label>
+                <label><input type="radio" name="p5" value="b"> Un archivo que almacena información del usuario en su navegador</label>
+                <label><input type="radio" name="p5" value="c"> Un virus informático</label>
+            </div>
+        </div>
+        
+        <!-- 6 -->
+        <div class="question">
+            <p>6. ¿Qué significa "URL"?</p>
+            <div class="options">
+                <label><input type="radio" name="p6" value="a"> Universal Resource Locator (Localizador Uniforme de Recursos)</label>
+                <label><input type="radio" name="p6" value="b"> User Registration Link</label>
+                <label><input type="radio" name="p6" value="c"> Universal Reading Language</label>
+            </div>
+        </div>
+        
+        <!-- 7 -->
+        <div class="question">
+            <p>7. ¿Qué es el "ciberacoso"?</p>
+            <div class="options">
+                <label><input type="radio" name="p7" value="a"> Uso excesivo de internet</label>
+                <label><input type="radio" name="p7" value="b"> Acoso o intimidación a través de medios digitales</label>
+                <label><input type="radio" name="p7" value="c"> Robo de información personal</label>
+            </div>
+        </div>
+        
+        <!-- 8 -->
+        <div class="question">
+            <p>8. ¿Qué es un "hashtag"?</p>
+            <div class="options">
+                <label><input type="radio" name="p8" value="a"> Una etiqueta precedida por el símbolo # para categorizar contenido</label>
+                <label><input type="radio" name="p8" value="b"> Un tipo de contraseña</label>
+                <label><input type="radio" name="p8" value="c"> Un error en un programa</label>
+            </div>
+        </div>
+        
+        <!-- 9 -->
+        <div class="question">
+            <p>9. ¿Qué significa "wi-fi"?</p>
+            <div class="options">
+                <label><input type="radio" name="p9" value="a"> Wireless Fidelity (Fidelidad Inalámbrica)</label>
+                <label><input type="radio" name="p9" value="b"> Wide Internet Fast Interface</label>
+                <label><input type="radio" name="p9" value="c"> Wireless Internet Frequency</label>
+            </div>
+        </div>
+        
+        <!-- 10 -->
+        <div class="question">
+            <p>10. ¿Qué es la "huella digital"?</p>
+            <div class="options">
+                <label><input type="radio" name="p10" value="a"> La impresión del dedo en un sensor</label>
+                <label><input type="radio" name="p10" value="b"> El rastro de información que dejamos al usar internet</label>
+                <label><input type="radio" name="p10" value="c"> Un tipo de firma electrónica</label>
+            </div>
+        </div>
+        
+        <!-- 11 -->
+        <div class="question">
+            <p>11. ¿Qué significa "VPN"?</p>
+            <div class="options">
+                <label><input type="radio" name="p11" value="a"> Virtual Private Network (Red Privada Virtual)</label>
+                <label><input type="radio" name="p11" value="b"> Very Protected Network</label>
+                <label><input type="radio" name="p11" value="c"> Virtual Public Network</label>
+            </div>
+        </div>
+        
+        <!-- 12 -->
+        <div class="question">
+            <p>12. ¿Qué es el "spam"?</p>
+            <div class="options">
+                <label><input type="radio" name="p12" value="a"> Comida enlatada</label>
+                <label><input type="radio" name="p12" value="b"> Mensajes no deseados o correo basura</label>
+                <label><input type="radio" name="p12" value="c"> Un virus informático</label>
+            </div>
+        </div>
+        
+        <!-- 13 -->
+        <div class="question">
+            <p>13. ¿Qué es la "nube" en informática?</p>
+            <div class="options">
+                <label><input type="radio" name="p13" value="a"> Servicios de almacenamiento y procesamiento en servidores remotos</label>
+                <label><input type="radio" name="p13" value="b"> Un tipo de virus</label>
+                <label><input type="radio" name="p13" value="c"> Una aplicación meteorológica</label>
+            </div>
+        </div>
+        
+        <!-- 14 -->
+        <div class="question">
+            <p>14. ¿Qué significa "HTTP"?</p>
+            <div class="options">
+                <label><input type="radio" name="p14" value="a"> HyperText Transfer Protocol (Protocolo de Transferencia de Hipertexto)</label>
+                <label><input type="radio" name="p14" value="b"> High Tech Transfer Program</label>
+                <label><input type="radio" name="p14" value="c"> Hyper Transfer Text Protocol</label>
+            </div>
+        </div>
+        
+        <!-- 15 -->
+        <div class="question">
+            <p>15. ¿Qué es la "identidad digital"?</p>
+            <div class="options">
+                <label><input type="radio" name="p15" value="a"> La forma en que nos presentamos en internet</label>
+                <label><input type="radio" name="p15" value="b"> Un número de identificación</label>
+                <label><input type="radio" name="p15" value="c"> Una contraseña segura</label>
+            </div>
+        </div>
+        
+        <!-- 16 -->
+        <div class="question">
+            <p>16. ¿Qué significa "IoT"?</p>
+            <div class="options">
+                <label><input type="radio" name="p16" value="a"> Internet of Things (Internet de las Cosas)</label>
+                <label><input type="radio" name="p16" value="b"> International Online Technology</label>
+                <label><input type="radio" name="p16" value="c"> Internet Organization Team</label>
+            </div>
+        </div>
+        
+        <!-- 17 -->
+        <div class="question">
+            <p>17. ¿Qué es el "copyleft"?</p>
+            <div class="options">
+                <label><input type="radio" name="p17" value="a"> Una práctica que permite libre distribución y modificación de obras</label>
+                <label><input type="radio" name="p17" value="b"> Copiar información hacia la izquierda</label>
+                <label><input type="radio" name="p17" value="c"> Un tipo de licencia restrictiva</label>
+            </div>
+        </div>
+        
+        <!-- 18 -->
+        <div class="question">
+            <p>18. ¿Qué es la "alfabetización digital"?</p>
+            <div class="options">
+                <label><input type="radio" name="p18" value="a"> Saber leer y escribir en computadora</label>
+                <label><input type="radio" name="p18" value="b"> Habilidades para usar tecnología de manera efectiva</label>
+                <label><input type="radio" name="p18" value="c"> Programar computadoras</label>
+            </div>
+        </div>
+        
+        <!-- 19 -->
+        <div class="question">
+            <p>19. ¿Qué significa "HTML"?</p>
+            <div class="options">
+                <label><input type="radio" name="p19" value="a"> HyperText Markup Language</label>
+                <label><input type="radio" name="p19" value="b"> High Tech Modern Language</label>
+                <label><input type="radio" name="p19" value="c"> Hyper Transfer Markup Language</label>
+            </div>
+        </div>
+        
+        <!-- 20 -->
+        <div class="question">
+            <p>20. ¿Qué es un "blog"?</p>
+            <div class="options">
+                <label><input type="radio" name="p20" value="a"> Un sitio web con contenido actualizado regularmente</label>
+                <label><input type="radio" name="p20" value="b"> Un tipo de videojuego</label>
+                <label><input type="radio" name="p20" value="c"> Una aplicación de mensajería</label>
+            </div>
+        </div>
+        
+        <div class="quiz-submit">
+            <button type="submit" class="btn btn-calificar" data-materia="cultura">
+                <i class="fas fa-check-circle"></i> Calificar Cuestionario
+            </button>
+        </div>
+    </form>
+    
+    <div class="result" id="resultado-cultura">
+        <div id="resultado-texto-cultura"></div>
+    </div>
+</section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM footer">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

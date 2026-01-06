@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseña Sistemas - CECyTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html" class="active">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html">Química</a></li>
+                    <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 2</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la materia -->
+    <main class="container">
+        <section class="materia-header">
+            <h1>Diseña Sistemas</h1>
+            <p class="materia-subtitle">Diseño y desarrollo de sistemas de software informativo.</p>
+        </section>
+
+        <!-- Navegación rápida por temas -->
+        <section class="temas-rapidos">
+            <h2><i class="fas fa-bolt"></i> Acceso Rápido a Temas</h2>
+            <div class="temas-grid">
+                <a href="#introduccion-programacion" class="tema-rapido">
+                    <i class="fas fa-code"></i>
+                    <span>Introducción Programación</span>
+                </a>
+                <a href="#algoritmos" class="tema-rapido">
+                    <i class="fas fa-sitemap"></i>
+                    <span>Algoritmos</span>
+                </a>
+                <a href="#html-css" class="tema-rapido">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML y CSS</span>
+                </a>
+                <a href="#javascript" class="tema-rapido">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </a>
+                <a href="#base-datos" class="tema-rapido">
+                    <i class="fas fa-database"></i>
+                    <span>Base de Datos</span>
+                </a>
+                <a href="#analisis-sistemas" class="tema-rapido">
+                    <i class="fas fa-project-diagram"></i>
+                    <span>Análisis de Sistemas</span>
+                </a>
+                <a href="#ciclo-vida" class="tema-rapido">
+                    <i class="fas fa-recycle"></i>
+                    <span>Ciclo de Vida</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Temas Principales con enlaces internos -->
+        <section class="content-section">
+            <h2>Temas Principales</h2>
+            
+            <div class="temas-lista">
+                <!-- Introducción a la Programación -->
+                <div class="tema-item" id="introduccion-programacion">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-code"></i> Introducción a la Programación</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la programación?</h4>
+                            <p>La programación es el proceso de crear un conjunto de instrucciones que le dicen a una computadora cómo realizar una tarea. Es la base del desarrollo de software y aplicaciones informáticas.</p>
+                            
+                            <h4>Conceptos fundamentales:</h4>
+                            <ul>
+                                <li><strong>Lenguaje de programación:</strong> Conjunto de reglas y símbolos para escribir programas</li>
+                                <li><strong>Variables:</strong> Espacios de memoria para almacenar datos</li>
+                                <li><strong>Estructuras de control:</strong> Condicionales (if/else) y bucles (for/while)</li>
+                                <li><strong>Funciones:</strong> Bloques de código reutilizables</li>
+                                <li><strong>Sintaxis:</strong> Reglas gramaticales del lenguaje</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos adicionales:</h4>
+                                <a href="https://es.wikipedia.org/wiki/Programaci%C3%B3n" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Wikipedia - Programación
+                                </a>
+                                <a href="https://www.w3schools.com/" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> W3Schools - Tutoriales
+                                </a>
+                                <!-- Espacio para imagen relacionada -->
+                                <div class="tema-imagen">
+                                    <img src="trabajo_diseña.jpeg" alt="trabajo de diseña">
+                                    <p class="imagen-desc"> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Algoritmos -->
+                <div class="tema-item" id="algoritmos">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-sitemap"></i> Algoritmos y Lógica de Programación</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es un algoritmo?</h4>
+                            <p>Un algoritmo es una secuencia finita de instrucciones bien definidas para resolver un problema o realizar una tarea específica.</p>
+                            
+                            <h4>Características de un buen algoritmo:</h4>
+                            <ul>
+                                <li><strong>Preciso:</strong> Instrucciones claras y sin ambigüedad</li>
+                                <li><strong>Finito:</strong> Debe terminar en algún momento</li>
+                                <li><strong>Definido:</strong> Mismo resultado con mismos datos de entrada</li>
+                                <li><strong>Eficiente:</strong> Uso óptimo de recursos</li>
+                                <li><strong>General:</strong> Resuelve una clase de problemas</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Trabajo realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Desarrollo de algoritmos para problemas matemáticos</h5>
+                                    <p>Creación de algoritmos para calcular áreas, volúmenes y resolver ecuaciones.</p>
+                                    <!-- Espacio para foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="trabajo_diseña2.jpeg" alt="trabajo de diseña">
+                                    </div>
+                                    <a href="#" class="pdf-link">
+                                        <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTML y CSS -->
+                <div class="tema-item" id="html-css">
+                    <div class="tema-header">
+                        <h3><i class="fab fa-html5"></i> HTML y CSS - Desarrollo Web Frontend</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>HTML (HyperText Markup Language):</h4>
+                            <p>Lenguaje de marcado para crear la estructura y contenido de páginas web.</p>
+                            
+                            <h4>CSS (Cascading Style Sheets):</h4>
+                            <p>Lenguaje para definir el estilo y presentación de documentos HTML.</p>
+                            
+                            <h4>Elementos básicos:</h4>
+                            <ul>
+                                <li><strong>Etiquetas HTML:</strong> &lt;div&gt;, &lt;p&gt;, &lt;a&gt;, &lt;img&gt;, &lt;form&gt;</li>
+                                <li><strong>Selectores CSS:</strong> Clases, IDs, elementos, pseudo-clases</li>
+                                <li><strong>Propiedades CSS:</strong> color, font-size, margin, padding, display</li>
+                                <li><strong>Box Model:</strong> Contenido, padding, border, margin</li>
+                                <li><strong>Responsive Design:</strong> Media queries, unidades flexibles</li>
+                            </ul>
+
+                <!-- JavaScript -->
+                <div class="tema-item" id="javascript">
+                    <div class="tema-header">
+                        <h3><i class="fab fa-js"></i> JavaScript - Programación Web</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es JavaScript?</h4>
+                            <p>Lenguaje de programación interpretado que se utiliza principalmente para añadir interactividad a las páginas web.</p>
+                            
+                            <h4>Características principales:</h4>
+                            <ul>
+                                <li><strong>Interpretado:</strong> No necesita compilación</li>
+                                <li><strong>Orientado a objetos:</strong> Basado en prototipos</li>
+                                <li><strong>Del lado del cliente:</strong> Se ejecuta en el navegador</li>
+                                <li><strong>Asíncrono:</strong> Puede realizar múltiples operaciones simultáneas</li>
+                                <li><strong>Multiplataforma:</strong> Funciona en todos los navegadores modernos</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Calculadora web con JavaScript</h5>
+                                    <p>Desarrollo de una calculadora funcional con operaciones básicas usando HTML, CSS y JavaScript.</p>
+                                    <!-- Espacio para foto del proyecto -->
+                                    <div class="work-image">
+                                        <img src="trabajo_diseña3.jpeg" alt="trabajo de diseña">
+                                    </div>
+                                    <a href="#" class="pdf-link">
+                                        <i class="fas fa-code"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Base de Datos -->
+                <div class="tema-item" id="base-datos">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-database"></i> Base de Datos y SQL</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es una base de datos?</h4>
+                            <p>Conjunto organizado de datos relacionados entre sí que son gestionados por un sistema de gestión de bases de datos (DBMS).</p>
+                            
+                            <h4>Tipos de bases de datos:</h4>
+                            <ul>
+                                <li><strong>Relacionales:</strong> MySQL, PostgreSQL, SQL Server</li>
+                                <li><strong>NoSQL:</strong> MongoDB, Cassandra, Redis</li>
+                                <li><strong>Jerárquicas:</strong> Basadas en árboles</li>
+                                <li><strong>En red:</strong> Basadas en grafos</li>
+                            </ul>
+                            
+                            <h4>SQL (Structured Query Language):</h4>
+                            <ul>
+                                <li><strong>CREATE:</strong> Crear tablas y bases de datos</li>
+                                <li><strong>SELECT:</strong> Consultar datos</li>
+                                <li><strong>INSERT:</strong> Insertar nuevos registros</li>
+                                <li><strong>UPDATE:</strong> Actualizar registros existentes</li>
+                                <li><strong>DELETE:</strong> Eliminar registros</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Análisis de Sistemas -->
+                <div class="tema-item" id="analisis-sistemas">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-project-diagram"></i> Análisis y Diseño de Sistemas</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Fases del análisis de sistemas:</h4>
+                            <p>Proceso de estudiar un sistema existente o planificado para identificar necesidades y especificar soluciones.</p>
+                            
+                            <h4>Metodologías de desarrollo:</h4>
+                            <ul>
+                                <li><strong>Cascada:</strong> Fases secuenciales lineales</li>
+                                <li><strong>Iterativo:</strong> Desarrollo por ciclos repetitivos</li>
+                                <li><strong>Ágil (Scrum):</strong> Desarrollo incremental y colaborativo</li>
+                                <li><strong>Prototipado:</strong> Creación de modelos preliminares</li>
+                            </ul>
+                            
+                            <h4>Diagramas UML (Unified Modeling Language):</h4>
+                            <ul>
+                                <li><strong>Diagrama de casos de uso:</strong> Funcionalidades del sistema</li>
+                                <li><strong>Diagrama de clases:</strong> Estructura estática</li>
+                                <li><strong>Diagrama de secuencia:</strong> Interacción entre objetos</li>
+                                <li><strong>Diagrama de actividad:</strong> Flujo de procesos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ciclo de Vida del Software -->
+                <div class="tema-item" id="ciclo-vida">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-recycle"></i> Ciclo de Vida del Software</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es el ciclo de vida del software?</h4>
+                            <p>Conjunto de etapas por las que pasa un proyecto de software desde su concepción hasta su retiro.</p>
+                            
+                            <h4>Etapas principales:</h4>
+                            <ul>
+                                <li><strong>Planificación:</strong> Definición de objetivos y recursos</li>
+                                <li><strong>Análisis:</strong> Estudio de requerimientos</li>
+                                <li><strong>Diseño:</strong> Arquitectura y especificaciones técnicas</li>
+                                <li><strong>Implementación:</strong> Codificación y pruebas unitarias</li>
+                                <li><strong>Pruebas:</strong> Verificación y validación</li>
+                                <li><strong>Despliegue:</strong> Instalación en producción</li>
+                                <li><strong>Mantenimiento:</strong> Correcciones y mejoras</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto final:</h4>
+                                <div class="work-sample">
+                                    <h5>Sistema de gestión escolar básico</h5>
+                                    <p>Desarrollo completo de un sistema web para gestión de alumnos, calificaciones y materias.</p>
+                                    <!-- Espacio para foto del proyecto -->
+                                    <div class="work-image">
+                                        <img src="trabajo_diseña8.jpeg" alt="trabajo de diseña">
+                                    </div>
+                                    <a href="#" class="pdf-link">
+                                        <i class="fas fa-file-pdf"></i> 
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de recursos adicionales -->
+        <section class="external-links">
+            <h2>Recursos Adicionales y Enlaces Externos</h2>
+            <div class="content-card">
+                <h3><i class="fas fa-external-link-alt"></i> Recursos para Programadores</h3>
+                <ul>
+                    <li>
+                        <a href="https://developer.mozilla.org/es/" target="_blank">
+                            <i class="fab fa-mdn"></i>
+                            <span>MDN Web Docs</span>
+                        </a>
+                        <p>Documentación completa sobre tecnologías web: HTML, CSS, JavaScript.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.w3schools.com/" target="_blank">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>W3Schools</span>
+                        </a>
+                        <p>Tutoriales interactivos y referencias de programación web.</p>
+                    </li>
+                    <li>
+                        <a href="https://github.com/" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <p>Plataforma de desarrollo colaborativo y control de versiones.</p>
+                    </li>
+                    <li>
+                        <a href="https://stackoverflow.com/" target="_blank">
+                            <i class="fab fa-stack-overflow"></i>
+                            <span>Stack Overflow</span>
+                        </a>
+                        <p>Comunidad de preguntas y respuestas para programadores.</p>
+                    </li>
+                    <li>
+                        <a href="https://code.visualstudio.com/" target="_blank">
+                            <i class="fas fa-code"></i>
+                            <span>Visual Studio Code</span>
+                        </a>
+                        <p>Editor de código fuente gratuito y potente.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Cuestionario de evaluación -->
+<section class="quiz-section">
+    <h3><i class="fas fa-question-circle"></i> Cuestionario de Diseña Sistemas (20 preguntas)</h3>
+    <form class="quiz-diseña" id="quiz-diseña">
+        <!-- 1 -->
+        <div class="question">
+            <p>1. ¿Qué significa HTML?</p>
+            <div class="options">
+                <label><input type="radio" name="p1" value="a"> HyperText Markup Language</label>
+                <label><input type="radio" name="p1" value="b"> High Technical Modern Language</label>
+                <label><input type="radio" name="p1" value="c"> Hyper Transfer Markup Language</label>
+            </div>
+        </div>
+        
+        <!-- 2 -->
+        <div class="question">
+            <p>2. ¿Cuál es la función principal de CSS?</p>
+            <div class="options">
+                <label><input type="radio" name="p2" value="a"> Definir la estructura de una página web</label>
+                <label><input type="radio" name="p2" value="b"> Añadir interactividad a una página web</label>
+                <label><input type="radio" name="p2" value="c"> Definir el estilo y presentación de una página web</label>
+            </div>
+        </div>
+        
+        <!-- 3 -->
+        <div class="question">
+            <p>3. ¿Qué es un algoritmo?</p>
+            <div class="options">
+                <label><input type="radio" name="p3" value="a"> Un tipo de lenguaje de programación</label>
+                <label><input type="radio" name="p3" value="b"> Una secuencia de pasos para resolver un problema</label>
+                <label><input type="radio" name="p3" value="c"> Un componente físico de la computadora</label>
+            </div>
+        </div>
+        
+        <!-- 4 -->
+        <div class="question">
+            <p>4. ¿Qué significa SQL?</p>
+            <div class="options">
+                <label><input type="radio" name="p4" value="a"> Structured Query Language</label>
+                <label><input type="radio" name="p4" value="b"> Simple Question Language</label>
+                <label><input type="radio" name="p4" value="c"> System Query Logic</label>
+            </div>
+        </div>
+        
+        <!-- 5 -->
+        <div class="question">
+            <p>5. ¿Cuál es el propósito de JavaScript?</p>
+            <div class="options">
+                <label><input type="radio" name="p5" value="a"> Estilizar páginas web</label>
+                <label><input type="radio" name="p5" value="b"> Crear la estructura de páginas web</label>
+                <label><input type="radio" name="p5" value="c"> Añadir interactividad a páginas web</label>
+            </div>
+        </div>
+        
+        <!-- 6 -->
+        <div class="question">
+            <p>6. ¿Qué es una variable en programación?</p>
+            <div class="options">
+                <label><input type="radio" name="p6" value="a"> Un valor constante que no cambia</label>
+                <label><input type="radio" name="p6" value="b"> Un espacio de memoria para almacenar datos</label>
+                <label><input type="radio" name="p6" value="c"> Un tipo de estructura de control</label>
+            </div>
+        </div>
+        
+        <!-- 7 -->
+        <div class="question">
+            <p>7. ¿Qué comando SQL se usa para consultar datos?</p>
+            <div class="options">
+                <label><input type="radio" name="p7" value="a"> INSERT</label>
+                <label><input type="radio" name="p7" value="b"> SELECT</label>
+                <label><input type="radio" name="p7" value="c"> UPDATE</label>
+            </div>
+        </div>
+        
+        <!-- 8 -->
+        <div class="question">
+            <p>8. ¿Qué es el ciclo de vida del software?</p>
+            <div class="options">
+                <label><input type="radio" name="p8" value="a"> El tiempo que tarda en ejecutarse un programa</label>
+                <label><input type="radio" name="p8" value="b"> Las etapas por las que pasa un proyecto de software</label>
+                <label><input type="radio" name="p8" value="c"> La duración de la garantía de un software</label>
+            </div>
+        </div>
+        
+        <!-- 9 -->
+        <div class="question">
+            <p>9. ¿Qué es un bucle "for"?</p>
+            <div class="options">
+                <label><input type="radio" name="p9" value="a"> Una estructura que repite código un número específico de veces</label>
+                <label><input type="radio" name="p9" value="b"> Un tipo de variable</label>
+                <label><input type="radio" name="p9" value="c"> Una función matemática</label>
+            </div>
+        </div>
+        
+        <!-- 10 -->
+        <div class="question">
+            <p>10. ¿Qué significa "IDE"?</p>
+            <div class="options">
+                <label><input type="radio" name="p10" value="a"> Integrated Development Environment (Entorno de Desarrollo Integrado)</label>
+                <label><input type="radio" name="p10" value="b"> Internet Development Engine</label>
+                <label><input type="radio" name="p10" value="c"> Internal Data Exchange</label>
+            </div>
+        </div>
+        
+        <!-- 11 -->
+        <div class="question">
+            <p>11. ¿Qué es GitHub?</p>
+            <div class="options">
+                <label><input type="radio" name="p11" value="a"> Una plataforma para alojar y colaborar en proyectos de código</label>
+                <label><input type="radio" name="p11" value="b"> Un lenguaje de programación</label>
+                <label><input type="radio" name="p11" value="c"> Un sistema operativo</label>
+            </div>
+        </div>
+        
+        <!-- 12 -->
+        <div class="question">
+            <p>12. ¿Qué es un "array"?</p>
+            <div class="options">
+                <label><input type="radio" name="p12" value="a"> Una estructura que almacena múltiples valores en una variable</label>
+                <label><input type="radio" name="p12" value="b"> Un tipo de base de datos</label>
+                                <label><input type="radio" name="p12" value="c"> Un algoritmo de ordenamiento</label>
+            </div>
+        </div>
+        
+        <!-- 13 -->
+        <div class="question">
+            <p>13. ¿Qué es la depuración (debugging)?</p>
+            <div class="options">
+                <label><input type="radio" name="p13" value="a"> Proceso de encontrar y corregir errores en el código</label>
+                <label><input type="radio" name="p13" value="b"> Eliminar código innecesario</label>
+                <label><input type="radio" name="p13" value="c"> Documentar el código</label>
+            </div>
+        </div>
+        
+        <!-- 14 -->
+        <div class="question">
+            <p>14. ¿Qué es una "función" en programación?</p>
+            <div class="options">
+                <label><input type="radio" name="p14" value="a"> Un bloque de código reutilizable que realiza una tarea específica</label>
+                <label><input type="radio" name="p14" value="b"> Una variable global</label>
+                <label><input type="radio" name="p14" value="c"> Un tipo de bucle</label>
+            </div>
+        </div>
+        
+        <!-- 15 -->
+        <div class="question">
+            <p>15. ¿Qué significa "UML"?</p>
+            <div class="options">
+                <label><input type="radio" name="p15" value="a"> Unified Modeling Language (Lenguaje Unificado de Modelado)</label>
+                <label><input type="radio" name="p15" value="b"> Universal Machine Language</label>
+                <label><input type="radio" name="p15" value="c"> User Management Logic</label>
+            </div>
+        </div>
+        
+        <!-- 16 -->
+        <div class="question">
+            <p>16. ¿Qué es una base de datos relacional?</p>
+            <div class="options">
+                <label><input type="radio" name="p16" value="a"> Base de datos que organiza datos en tablas relacionadas</label>
+                <label><input type="radio" name="p16" value="b"> Base de datos que solo almacena texto</label>
+                <label><input type="radio" name="p16" value="c"> Base de datos que no necesita conexión a internet</label>
+            </div>
+        </div>
+        
+        <!-- 17 -->
+        <div class="question">
+            <p>17. ¿Qué es el "frontend" en desarrollo web?</p>
+            <div class="options">
+                <label><input type="radio" name="p17" value="a"> La parte del sitio web que ve e interactúa el usuario</label>
+                <label><input type="radio" name="p17" value="b"> La parte del servidor</label>
+                <label><input type="radio" name="p17" value="c"> La base de datos</label>
+            </div>
+        </div>
+        
+        <!-- 18 -->
+        <div class="question">
+            <p>18. ¿Qué es Git?</p>
+            <div class="options">
+                <label><input type="radio" name="p18" value="a"> Sistema de control de versiones distribuido</label>
+                <label><input type="radio" name="p18" value="b"> Un lenguaje de programación</label>
+                <label><input type="radio" name="p18" value="c"> Un editor de texto</label>
+            </div>
+        </div>
+        
+        <!-- 19 -->
+        <div class="question">
+            <p>19. ¿Qué es un "framework"?</p>
+            <div class="options">
+                <label><input type="radio" name="p19" value="a"> Conjunto de herramientas y bibliotecas para desarrollar software</label>
+                <label><input type="radio" name="p19" value="b"> Un tipo de computadora</label>
+                <label><input type="radio" name="p19" value="c"> Un lenguaje de marcado</label>
+            </div>
+        </div>
+        
+        <!-- 20 -->
+        <div class="question">
+            <p>20. ¿Qué es el "backend" en desarrollo web?</p>
+            <div class="options">
+                <label><input type="radio" name="p20" value="a"> La parte del servidor y base de datos que el usuario no ve</label>
+                <label><input type="radio" name="p20" value="b"> El diseño visual del sitio</label>
+                <label><input type="radio" name="p20" value="c"> Los archivos HTML</label>
+            </div>
+        </div>
+        
+        <div class="quiz-submit">
+            <button type="submit" class="btn btn-calificar" data-materia="diseña">
+                <i class="fas fa-check-circle"></i> Calificar Cuestionario
+            </button>
+        </div>
+    </form>
+    
+    <div class="result" id="resultado-diseña">
+        <div id="resultado-texto-diseña"></div>
+    </div>
+</section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM footer">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

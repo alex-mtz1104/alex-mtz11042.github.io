@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Química - CECyTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabecera con navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html" class="active">Química</a></li>
+                    <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 2</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la materia -->
+    <main class="container">
+        <section class="materia-header">
+            <h1>Química</h1>
+            <p class="materia-subtitle">Estudio de la composición, estructura, propiedades y transformaciones de la materia.</p>
+        </section>
+
+        <!-- Navegación rápida por temas -->
+        <section class="temas-rapidos">
+            <h2><i class="fas fa-bolt"></i> Acceso Rápido a Temas</h2>
+            <div class="temas-grid">
+                <a href="#introduccion-quimica" class="tema-rapido">
+                    <i class="fas fa-atom"></i>
+                    <span>Introducción</span>
+                </a>
+                <a href="#materia-energia" class="tema-rapido">
+                    <i class="fas fa-vial"></i>
+                    <span>Materia y Energía</span>
+                </a>
+                <a href="#estructura-atomica" class="tema-rapido">
+                    <i class="fas fa-atom"></i>
+                    <span>Estructura Atómica</span>
+                </a>
+                <a href="#tabla-periodica" class="tema-rapido">
+                    <i class="fas fa-table"></i>
+                    <span>Tabla Periódica</span>
+                </a>
+                <a href="#enlaces-quimicos" class="tema-rapido">
+                    <i class="fas fa-link"></i>
+                    <span>Enlaces Químicos</span>
+                </a>
+                <a href="#reacciones-quimicas" class="tema-rapido">
+                    <i class="fas fa-fire"></i>
+                    <span>Reacciones Químicas</span>
+                </a>
+                <a href="#quimica-organica" class="tema-rapido">
+                    <i class="fas fa-dna"></i>
+                    <span>Química Orgánica</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Temas Principales con enlaces internos -->
+        <section class="content-section">
+            <h2>Temas Principales</h2>
+            
+            <div class="temas-lista">
+                <!-- Introducción a la Química -->
+                <div class="tema-item" id="introduccion-quimica">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-atom"></i> Introducción a la Química</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la Química?</h4>
+                            <p>La Química es la ciencia que estudia la composición, estructura, propiedades y transformaciones de la materia, así como los cambios energéticos asociados a estos procesos.</p>
+                            
+                            <h4>Ramas principales de la Química:</h4>
+                            <ul>
+                                <li><strong>Química General:</strong> Principios fundamentales de la química</li>
+                                <li><strong>Química Inorgánica:</strong> Estudio de elementos y compuestos sin carbono</li>
+                                <li><strong>Química Orgánica:</strong> Estudio de compuestos del carbono</li>
+                                <li><strong>Química Analítica:</strong> Identificación y cuantificación de sustancias</li>
+                                <li><strong>Química Física:</strong> Aplicación de leyes físicas a procesos químicos</li>
+                                <li><strong>Bioquímica:</strong> Estudio de procesos químicos en seres vivos</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos adicionales:</h4>
+                                <a href="https://es.wikipedia.org/wiki/Qu%C3%ADmica" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Wikipedia - Química
+                                </a>
+                                <!-- Espacio para imagen relacionada -->
+                                <div class="tema-imagen">
+                                    <img src="quimica1.jpeg" alt="Introducción a la Química">
+                                    <p class="imagen-desc">Representación de las diferentes ramas de la química</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Materia y Energía -->
+                <div class="tema-item" id="materia-energia">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-vial"></i> Materia y Energía</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Concepto de materia:</h4>
+                            <p>Todo lo que ocupa un lugar en el espacio, tiene masa y está compuesto por átomos y moléculas.</p>
+                            
+                            <h4>Estados de la materia:</h4>
+                            <ul>
+                                <li><strong>Sólido:</strong> Forma y volumen definidos</li>
+                                <li><strong>Líquido:</strong> Volumen definido, forma del recipiente</li>
+                                <li><strong>Gaseoso:</strong> Sin forma ni volumen definidos</li>
+                                <li><strong>Plasma:</strong> Gas ionizado (cuarto estado)</li>
+                            </ul>
+                            
+                            <h4>Propiedades de la materia:</h4>
+                            <ul>
+                                <li><strong>Extensivas:</strong> Dependen de la cantidad (masa, volumen)</li>
+                                <li><strong>Intensivas:</strong> Independientes de la cantidad (densidad, punto de fusión)</li>
+                                <li><strong>Físicas:</strong> Observables sin cambiar composición</li>
+                                <li><strong>Químicas:</strong> Capacidad de transformarse en otras sustancias</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Práctica de laboratorio:</h4>
+                                <div class="work-sample">
+                                    <h5>Identificación de propiedades físicas y químicas</h5>
+                                    <p>Experimento para diferenciar propiedades físicas y químicas de diferentes sustancias.</p>
+                                    <!-- Espacio para foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="quimica2.jpeg" alt="Práctica de laboratorio">
+                                    </div>
+                                    <a href="#" class="pdf-link">
+                                        <i class="fas fa-file-pdf"></i> Ver informe de laboratorio
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estructura Atómica -->
+                <div class="tema-item" id="estructura-atomica">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-atom"></i> Estructura Atómica</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Modelos atómicos:</h4>
+                            <p>Representaciones teóricas que describen la estructura del átomo a lo largo de la historia.</p>
+                            
+                            <h4>Evolución de los modelos atómicos:</h4>
+                            <ul>
+                                <li><strong>Dalton (1808):</strong> Átomo como esfera indivisible</li>
+                                <li><strong>Thomson (1897):</strong> Modelo del pudín de pasas</li>
+                                <li><strong>Rutherford (1911):</strong> Modelo planetario</li>
+                                <li><strong>Bohr (1913):</strong> Niveles de energía cuantizados</li>
+                                <li><strong>Modelo actual:</strong> Nube electrónica y orbitales</li>
+                            </ul>
+                            
+                            <h4>Partículas subatómicas:</h4>
+                            <ul>
+                                <li><strong>Protón:</strong> Carga positiva, masa ≈ 1 uma</li>
+                                <li><strong>Neutrón:</strong> Sin carga, masa ≈ 1 uma</li>
+                                <li><strong>Electrón:</strong> Carga negativa, masa despreciable</li>
+                            </ul>
+
+                <!-- Tabla Periódica -->
+                <div class="tema-item" id="tabla-periodica">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-table"></i> Tabla Periódica de los Elementos</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Historia de la tabla periódica:</h4>
+                            <p>Dmitri Mendeléyev organizó los elementos conocidos en 1869 según sus propiedades periódicas, prediciendo la existencia de elementos aún no descubiertos.</p>
+                            
+                            <h4>Organización de la tabla periódica:</h4>
+                            <ul>
+                                <li><strong>Períodos:</strong> Filas horizontales (7 períodos)</li>
+                                <li><strong>Grupos:</strong> Columnas verticales (18 grupos)</li>
+                                <li><strong>Metales:</strong> Lado izquierdo y centro</li>
+                                <li><strong>No metales:</strong> Lado derecho</li>
+                                <li><strong>Metaloides:</strong> Propiedades intermedias</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Creación de tabla periódica interactiva</h5>
+                                    <p>Elaboración de una tabla periódica con información detallada de cada elemento.</p>
+                                    <!-- Espacio para foto del proyecto -->
+                                    <div class="work-image">
+                                        <img src="quimica3.jpeg" alt="Proyecto tabla periódica">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enlaces Químicos -->
+                <div class="tema-item" id="enlaces-quimicos">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-link"></i> Enlaces Químicos</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es un enlace químico?</h4>
+                            <p>Fuerza que mantiene unidos a los átomos en las moléculas y compuestos.</p>
+                            
+                            <h4>Tipos de enlaces químicos:</h4>
+                            <ul>
+                                <li><strong>Enlace iónico:</strong> Transferencia de electrones entre metales y no metales</li>
+                                <li><strong>Enlace covalente:</strong> Compartición de pares de electrones entre no metales</li>
+                                <li><strong>Enlace metálico:</strong> Mar de electrones entre átomos de metal</li>
+                                <li><strong>Enlace de hidrógeno:</strong> Fuerza intermolecular especial en moléculas con H</li>
+                                <li><strong>Fuerzas de Van der Waals:</strong> Fuerzas intermoleculares débiles</li>
+                            </ul>
+                            
+                            <h4>Propiedades según tipo de enlace:</h4>
+                            <ul>
+                                <li><strong>Iónicos:</strong> Sólidos cristalinos, altos puntos de fusión, conductores en disolución</li>
+                                <li><strong>Covalentes:</strong> Gases, líquidos o sólidos de bajos puntos de fusión</li>
+                                <li><strong>Metálicos:</strong> Buenos conductores, maleables, dúctiles</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reacciones Químicas -->
+                <div class="tema-item" id="reacciones-quimicas">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-fire"></i> Reacciones Químicas</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es una reacción química?</h4>
+                            <p>Proceso en el que una o más sustancias (reactivos) se transforman en otras sustancias diferentes (productos).</p>
+                            
+                            <h4>Tipos de reacciones químicas:</h4>
+                            <ul>
+                                <li><strong>Síntesis:</strong> A + B → AB</li>
+                                <li><strong>Descomposición:</strong> AB → A + B</li>
+                                <li><strong>Desplazamiento simple:</strong> A + BC → AC + B</li>
+                                <li><strong>Doble desplazamiento:</strong> AB + CD → AD + CB</li>
+                                <li><strong>Combustión:</strong> Sustancia + O₂ → CO₂ + H₂O</li>
+                                <li><strong>Ácido-base:</strong> Ácido + Base → Sal + Agua</li>
+                            </ul>
+                            
+                            <h4>Balanceo de ecuaciones:</h4>
+                            <p>Método para igualar el número de átomos de cada elemento en reactivos y productos.</p>
+                            <ul>
+                                <li><strong>Método de tanteo:</strong> Por inspección</li>
+                                <li><strong>Método algebraico:</strong> Uso de ecuaciones</li>
+                                <li><strong>Método redox:</strong> Para reacciones de oxidación-reducción</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Química Orgánica -->
+                <div class="tema-item" id="quimica-organica">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-dna"></i> Química Orgánica</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la química orgánica?</h4>
+                            <p>Rama de la química que estudia los compuestos del carbono, especialmente aquellos que contienen enlaces carbono-hidrógeno.</p>
+                            
+                            <h4>Hidrocarburos:</h4>
+                            <ul>
+                                <li><strong>Alcanos:</strong> Enlaces simples (metano, etano, propano)</li>
+                                <li><strong>Alquenos:</strong> Contienen dobles enlaces (etileno)</li>
+                                <li><strong>Alquinos:</strong> Contienen triples enlaces (acetileno)</li>
+                                <li><strong>Aromáticos:</strong> Anillos bencénicos (benceno)</li>
+                            </ul>
+                            
+                            <h4>Grupos funcionales:</h4>
+                            <ul>
+                                <li><strong>Alcoholes:</strong> Grupo -OH (metanol, etanol)</li>
+                                <li><strong>Ácidos carboxílicos:</strong> Grupo -COOH (ácido acético)</li>
+                                <li><strong>Aminas:</strong> Grupo -NH₂ (metilamina)</li>
+                                <li><strong>Ésteres:</strong> Derivados de ácidos (acetato de etilo)</li>
+                                <li><strong>Aldehídos y cetonas:</strong> Grupos carbonilo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de recursos adicionales -->
+        <section class="external-links">
+            <h2>Recursos Adicionales y Enlaces Externos</h2>
+            <div class="content-card">
+                <h3><i class="fas fa-external-link-alt"></i> Recursos para el Estudio de la Química</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.rsc.org/" target="_blank">
+                            <i class="fas fa-flask"></i>
+                            <span>Royal Society of Chemistry</span>
+                        </a>
+                        <p>Sociedad real de química con recursos educativos en inglés.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.acs.org/content/acs/en/education/students/highschool/chemistryclubs/activities/periodic-table.html" target="_blank">
+                            <i class="fas fa-table"></i>
+                            <span>American Chemical Society - Tabla Periódica</span>
+                        </a>
+                        <p>Recursos interactivos sobre la tabla periódica.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.khanacademy.org/science/chemistry" target="_blank">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Khan Academy - Química</span>
+                        </a>
+                        <p>Cursos gratuitos y ejercicios de química en español.</p>
+                    </li>
+                    <li>
+                        <a href="https://phet.colorado.edu/es/simulations/filter?subjects=chemistry&type=html" target="_blank">
+                            <i class="fas fa-vial"></i>
+                            <span>PhET - Simulaciones de Química</span>
+                        </a>
+                        <p>Simulaciones interactivas de experimentos químicos.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.webelements.com/" target="_blank">
+                            <i class="fas fa-atom"></i>
+                            <span>WebElements - Tabla Periódica Online</span>
+                        </a>
+                        <p>Tabla periódica interactiva con información detallada de cada elemento.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    <!-- Cuestionario de evaluación -->
+    <section class="quiz-section">
+        <h3><i class="fas fa-question-circle"></i> Cuestionario de Química (20 preguntas)</h3>
+        <form class="quiz-quimica" id="quiz-quimica">
+            <!-- Pregunta 1 -->
+            <div class="question">
+                <p>1. ¿Qué es la química?</p>
+                <div class="options">
+                    <label><input type="radio" name="p1" value="a"> Ciencia que estudia los seres vivos</label>
+                    <label><input type="radio" name="p1" value="b"> Ciencia que estudia la materia y sus transformaciones</label>
+                    <label><input type="radio" name="p1" value="c"> Ciencia que estudia el movimiento de los cuerpos</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 2 -->
+            <div class="question">
+                <p>2. ¿Cuántos estados de la materia existen principalmente?</p>
+                <div class="options">
+                    <label><input type="radio" name="p2" value="a"> 2 (sólido y líquido)</label>
+                    <label><input type="radio" name="p2" value="b"> 3 (sólido, líquido y gaseoso)</label>
+                    <label><input type="radio" name="p2" value="c"> 4 (sólido, líquido, gaseoso y plasma)</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 3 -->
+            <div class="question">
+                <p>3. ¿Quién propuso el modelo atómico planetario?</p>
+                <div class="options">
+                    <label><input type="radio" name="p3" value="a"> John Dalton</label>
+                    <label><input type="radio" name="p3" value="b"> Ernest Rutherford</label>
+                    <label><input type="radio" name="p3" value="c"> Niels Bohr</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 4 -->
+            <div class="question">
+                <p>4. ¿Cómo se organizan los elementos en la tabla periódica?</p>
+                <div class="options">
+                    <label><input type="radio" name="p4" value="a"> Por orden alfabético</label>
+                    <label><input type="radio" name="p4" value="b"> Por número atómico creciente</label>
+                    <label><input type="radio" name="p4" value="c"> Por fecha de descubrimiento</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 5 -->
+            <div class="question">
+                <p>5. ¿Qué tipo de enlace se forma entre un metal y un no metal?</p>
+                <div class="options">
+                    <label><input type="radio" name="p5" value="a"> Enlace covalente</label>
+                    <label><input type="radio" name="p5" value="b"> Enlace iónico</label>
+                    <label><input type="radio" name="p5" value="c"> Enlace metálico</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 6 -->
+            <div class="question">
+                <p>6. ¿Cuál es el símbolo químico del oro?</p>
+                <div class="options">
+                    <label><input type="radio" name="p6" value="a"> Ag</label>
+                    <label><input type="radio" name="p6" value="b"> Au</label>
+                    <label><input type="radio" name="p6" value="c"> Fe</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 7 -->
+            <div class="question">
+                <p>7. ¿Qué representa una ecuación química balanceada?</p>
+                <div class="options">
+                    <label><input type="radio" name="p7" value="a"> Igual número de moléculas en reactivos y productos</label>
+                    <label><input type="radio" name="p7" value="b"> Igual número de átomos de cada elemento en ambos lados</label>
+                    <label><input type="radio" name="p7" value="c"> Igual masa de reactivos y productos</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 8 -->
+            <div class="question">
+                <p>8. ¿Qué estudia la química orgánica?</p>
+                <div class="options">
+                    <label><input type="radio" name="p8" value="a"> Los compuestos inorgánicos</label>
+                    <label><input type="radio" name="p8" value="b"> Los compuestos del carbono</label>
+                    <label><input type="radio" name="p8" value="c"> Los elementos metálicos</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 9 -->
+            <div class="question">
+                <p>9. ¿Cuál es el pH del agua pura?</p>
+                <div class="options">
+                    <label><input type="radio" name="p9" value="a"> 0</label>
+                    <label><input type="radio" name="p9" value="b"> 7</label>
+                    <label><input type="radio" name="p9" value="c"> 14</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 10 -->
+            <div class="question">
+                <p>10. ¿Qué partícula subatómica tiene carga positiva?</p>
+                <div class="options">
+                    <label><input type="radio" name="p10" value="a"> Electrón</label>
+                    <label><input type="radio" name="p10" value="b"> Protón</label>
+                    <label><input type="radio" name="p10" value="c"> Neutrón</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 11 -->
+            <div class="question">
+                <p>11. ¿Cuál es el elemento más abundante en el universo?</p>
+                <div class="options">
+                    <label><input type="radio" name="p11" value="a"> Oxígeno</label>
+                    <label><input type="radio" name="p11" value="b"> Hidrógeno</label>
+                    <label><input type="radio" name="p11" value="c"> Carbono</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 12 -->
+            <div class="question">
+                <p>12. ¿Qué es un catalizador?</p>
+                <div class="options">
+                    <label><input type="radio" name="p12" value="a"> Sustancia que acelera una reacción química sin consumirse</label>
+                    <label><input type="radio" name="p12" value="b"> Sustancia que se descompone en una reacción</label>
+                    <label><input type="radio" name="p12" value="c"> Sustancia que impide una reacción</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 13 -->
+            <div class="question">
+                <p>13. ¿Cuál es la fórmula química del agua?</p>
+                <div class="options">
+                    <label><input type="radio" name="p13" value="a"> CO₂</label>
+                    <label><input type="radio" name="p13" value="b"> H₂O</label>
+                    <label><input type="radio" name="p13" value="c"> NaCl</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 14 -->
+            <div class="question">
+                <p>14. ¿Qué es una reacción redox?</p>
+                <div class="options">
+                    <label><input type="radio" name="p14" value="a"> Reacción de oxidación-reducción</label>
+                    <label><input type="radio" name="p14" value="b"> Reacción de síntesis</label>
+                    <label><input type="radio" name="p14" value="c"> Reacción de combustión</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 15 -->
+            <div class="question">
+                <p>15. ¿Qué mide la escala de pH?</p>
+                <div class="options">
+                    <label><input type="radio" name="p15" value="a"> La acidez o basicidad de una solución</label>
+                    <label><input type="radio" name="p15" value="b"> La temperatura</label>
+                    <label><input type="radio" name="p15" value="c"> La densidad</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 16 -->
+            <div class="question">
+                <p>16. ¿Qué es la masa atómica?</p>
+                <div class="options">
+                    <label><input type="radio" name="p16" value="a"> El número de protones en un átomo</label>
+                    <label><input type="radio" name="p16" value="b"> La masa promedio de los átomos de un elemento</label>
+                    <label><input type="radio" name="p16" value="c"> El número de electrones en un átomo</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 17 -->
+            <div class="question">
+                <p>17. ¿Qué es un isótopo?</p>
+                <div class="options">
+                    <label><input type="radio" name="p17" value="a"> Átomos del mismo elemento con diferente número de neutrones</label>
+                    <label><input type="radio" name="p17" value="b"> Átomos de diferentes elementos</label>
+                    <label><input type="radio" name="p17" value="c"> Moléculas con la misma fórmula</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 18 -->
+            <div class="question">
+                <p>18. ¿Qué es la valencia de un elemento?</p>
+                <div class="options">
+                    <label><input type="radio" name="p18" value="a"> Capacidad de combinación con otros elementos</label>
+                    <label><input type="radio" name="p18" value="b"> Color característico</label>
+                    <label><input type="radio" name="p18" value="c"> Estado físico a temperatura ambiente</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 19 -->
+            <div class="question">
+                <p>19. ¿Qué es la densidad?</p>
+                <div class="options">
+                    <label><input type="radio" name="p19" value="a"> Masa por unidad de volumen</label>
+                    <label><input type="radio" name="p19" value="b"> Peso por unidad de área</label>
+                    <label><input type="radio" name="p19" value="c"> Volumen por unidad de masa</label>
+                </div>
+            </div>
+            
+            <!-- Pregunta 20 -->
+            <div class="question">
+                <p>20. ¿Qué es un polímero?</p>
+                <div class="options">
+                    <label><input type="radio" name="p20" value="a"> Molécula grande formada por la repetición de unidades más pequeñas</label>
+                    <label><input type="radio" name="p20" value="b"> Elemento químico radioactivo</label>
+                    <label><input type="radio" name="p20" value="c"> Compuesto inorgánico simple</label>
+                </div>
+            </div>
+            
+            <div class="quiz-submit">
+                <button type="submit" class="btn btn-calificar" data-materia="quimica">
+                    <i class="fas fa-check-circle"></i> Calificar Cuestionario
+                </button>
+            </div>
+        </form>
+        
+        <div class="result" id="resultado-quimica">
+            <div id="resultado-texto-quimica"></div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM footer">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

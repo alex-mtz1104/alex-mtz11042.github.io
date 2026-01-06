@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciencias Sociales - CECyTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabecera con navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html" class="active">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html">Química</a></li>
+                    <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 2</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la materia -->
+    <main class="container">
+        <section class="materia-header">
+            <h1>Ciencias Sociales</h1>
+            <p class="materia-subtitle">Estudio de las relaciones humanas, sociedad y cultura.</p>
+        </section>
+
+        <!-- Navegación rápida por temas -->
+        <section class="temas-rapidos">
+            <h2><i class="fas fa-bolt"></i> Acceso Rápido a Temas</h2>
+            <div class="temas-grid">
+                <a href="#introduccion" class="tema-rapido">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Introducción</span>
+                </a>
+                <a href="#estructura-social" class="tema-rapido">
+                    <i class="fas fa-sitemap"></i>
+                    <span>Estructura Social</span>
+                </a>
+                <a href="#procesos-politicos" class="tema-rapido">
+                    <i class="fas fa-landmark"></i>
+                    <span>Procesos Políticos</span>
+                </a>
+                <a href="#cultura-identidad" class="tema-rapido">
+                    <i class="fas fa-users"></i>
+                    <span>Cultura e Identidad</span>
+                </a>
+                <a href="#derechos-humanos" class="tema-rapido">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>Derechos Humanos</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Temas Principales con enlaces internos -->
+        <section class="content-section">
+            <h2>Temas Principales</h2>
+            
+            <div class="temas-lista">
+                <!-- Introducción -->
+                <div class="tema-item" id="introduccion">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-book-open"></i> Introducción a las Ciencias Sociales</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué son las Ciencias Sociales?</h4>
+                            <p>Las ciencias sociales son disciplinas científicas que se enfocan en el estudio de la sociedad y las relaciones humanas. Su objetivo principal es entender, explicar y predecir el comportamiento humano en contextos sociales.</p>
+                            
+                            <h4>Principales disciplinas:</h4>
+                            <ul>
+                                <li><strong>Sociología:</strong> Estudio de la sociedad, patrones sociales y relaciones</li>
+                                <li><strong>Antropología:</strong> Estudio de las culturas humanas y su desarrollo</li>
+                                <li><strong>Psicología Social:</strong> Estudio del comportamiento individual en contexto social</li>
+                                <li><strong>Ciencia Política:</strong> Estudio de los sistemas de gobierno y poder</li>
+                                <li><strong>Economía:</strong> Estudio de la producción, distribución y consumo de bienes</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos adicionales:</h4>
+                                <a href="https://es.wikipedia.org/wiki/Ciencias_sociales" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Más información en Wikipedia
+                                </a>
+                                <!-- Espacio para imagen relacionada -->
+                                <div class="tema-imagen">
+                                    <img src="sociales.jpeg" alt="Introducción a las Ciencias Sociales">
+                                    <p class="imagen-desc">Representación gráfica de las diferentes disciplinas de las ciencias sociales</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estructura Social -->
+                <div class="tema-item" id="estructura-social">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-sitemap"></i> Estructura y Cambio Social</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Conceptos clave:</h4>
+                            <p>La estructura social se refiere a la organización de la sociedad en grupos, instituciones y patrones de relación. El cambio social son las transformaciones significativas en estas estructuras a lo largo del tiempo.</p>
+                            
+                            <h4>Elementos de la estructura social:</h4>
+                            <ul>
+                                <li><strong>Estratificación social:</strong> División de la sociedad en clases o estratos</li>
+                                <li><strong>Instituciones sociales:</strong> Familia, educación, religión, gobierno</li>
+                                <li><strong>Roles y estatus:</strong> Posiciones y comportamientos esperados</li>
+                                <li><strong>Grupos sociales:</strong> Desde grupos primarios hasta organizaciones complejas</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Trabajo realizado:</h4>
+                                <div class="work-sample">
+                                    <!-- Espacio para foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="sociales2.jpeg" alt="trabajo sociales">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Procesos Políticos -->
+                <div class="tema-item" id="procesos-politicos">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-landmark"></i> Procesos Políticos y Económicos</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Sistemas políticos:</h4>
+                            <p>Estudio de las formas de gobierno, distribución del poder y participación ciudadana en la toma de decisiones colectivas.</p>
+                            
+                            <h4>Tipos de sistemas políticos:</h4>
+                            <ul>
+                                <li><strong>Democracia:</strong> Gobierno del pueblo, por el pueblo y para el pueblo</li>
+                                <li><strong>Autoritarismo:</strong> Concentración del poder en una persona o grupo</li>
+                                <li><strong>Totalitarismo:</strong> Control absoluto del estado sobre todos los aspectos de la vida</li>
+                                <li><strong>Monarquía:</strong> Gobierno hereditario</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos de estudio:</h4>
+                                <a href="https://www.ine.mx/" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Instituto Nacional Electoral (INE)
+                                </a>
+                                <a href="https://www.gob.mx/" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Portal del Gobierno de México
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cultura e Identidad -->
+                <div class="tema-item" id="cultura-identidad">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-users"></i> Cultura e Identidad</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Concepto de cultura:</h4>
+                            <p>La cultura incluye conocimientos, creencias, arte, moral, leyes, costumbres y cualquier otra capacidad adquirida por el ser humano como miembro de una sociedad.</p>
+                            
+                            <h4>Elementos culturales:</h4>
+                            <ul>
+                                <li><strong>Símbolos:</strong> Objetos, gestos o palabras que representan algo más</li>
+                                <li><strong>Valores:</strong> Creencias fundamentales sobre lo que es bueno o deseable</li>
+                                <li><strong>Normas:</strong> Reglas y expectativas de comportamiento</li>
+                                <li><strong>Lenguaje:</strong> Sistema de símbolos que permite la comunicación</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Derechos Humanos -->
+                <div class="tema-item" id="derechos-humanos">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-balance-scale"></i> Derechos Humanos y Ciudadanía</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>Concepto de derechos humanos:</h4>
+                            <p>Derechos inherentes a todos los seres humanos, sin distinción alguna de nacionalidad, lugar de residencia, sexo, origen nacional o étnico, color, religión, lengua, o cualquier otra condición.</p>
+                            
+                            <h4>Generaciones de derechos humanos:</h4>
+                            <ul>
+                                <li><strong>Primera generación:</strong> Derechos civiles y políticos (libertad, participación)</li>
+                                <li><strong>Segunda generación:</strong> Derechos económicos, sociales y culturales (educación, salud)</li>
+                                <li><strong>Tercera generación:</strong> Derechos de solidaridad (paz, desarrollo, ambiente)</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Actividad realizada:</h4>
+                                <div class="work-sample">
+                                    <!-- Espacio para foto de la actividad -->
+                                    <div class="work-image">
+                                        <img src="sociales3.jpeg" alt="trabajo sociales">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de recursos adicionales -->
+        <section class="external-links">
+            <h2>Recursos Adicionales y Enlaces Externos</h2>
+            <div class="content-card">
+                <h3><i class="fas fa-external-link-alt"></i> Fuentes de Información Confiables</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.inegi.org.mx/" target="_blank">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>INEGI - Instituto Nacional de Estadística y Geografía</span>
+                        </a>
+                        <p>Datos estadísticos oficiales de México sobre población, economía y sociedad.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.conapred.org.mx/" target="_blank">
+                            <i class="fas fa-hands-helping"></i>
+                            <span>CONAPRED - Consejo Nacional para Prevenir la Discriminación</span>
+                        </a>
+                        <p>Información sobre derechos humanos y lucha contra la discriminación.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.cndh.org.mx/" target="_blank">
+                            <i class="fas fa-balance-scale"></i>
+                            <span>CNDH - Comisión Nacional de los Derechos Humanos</span>
+                        </a>
+                        <p>Organismo autónomo encargado de proteger los derechos humanos en México.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.un.org/es/" target="_blank">
+                            <i class="fas fa-globe"></i>
+                            <span>Naciones Unidas</span>
+                        </a>
+                        <p>Organización internacional que trabaja en temas de paz, derechos humanos y desarrollo.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM footer">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CECyTEM - Materias Cursadas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabecera con navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html">Química</a></li>
+                    <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 1</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección principal con presentación -->
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Bienvenid@ al portal de CECyTEM</h2>
+                <p>Esta web está dedicado a mostrar las materias cursadas durante el segundosemestre, con información, recursos, trabajos realizados y actividades de evaluación.</p>
+                <a href="#materias" class="btn">Explorar Materias</a>
+            </div>
+            <div class="hero-image">
+                <img src="cecytem.jpeg" alt="logo_CECyTEM">
+            </div>
+        </section>
+
+        /* Lista de materias con anclas */
+        <section id="materias" class="materias-section">
+            <h2>Materias Cursadas</h2>
+            <div class="materias-grid">
+                <div class="materia-card">
+                    <div class="materia-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Ciencias Sociales</h3>
+                    <p>Estudio de las relaciones humanas, sociedad y fenómenos sociales.</p>
+                    <a href="Ciencias_sociales.html" class="btn-card">Ver Materia</a>
+                </div>
+                
+                <div class="materia-card">
+                    <div class="materia-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Cultura Digital</h3>
+                    <p>Exploración del impacto de la tecnología en la sociedad y cultura actual.</p>
+                    <a href="Cultura_digital.html" class="btn-card">Ver Materia</a>
+                </div>
+                
+                <div class="materia-card">
+                    <div class="materia-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Diseña Sistemas</h3>
+                    <p>Diseño y desarrollo de sistemas de software informativo.</p>
+                    <a href="Diseña_sistemas.html" class="btn-card">Ver Materia</a>
+                </div>
+                
+                <div class="materia-card">
+                    <div class="materia-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Química</h3>
+                    <p>Estudio de la composición, propiedades y transformaciones de la materia.</p>
+                    <a href="Química.html" class="btn-card">Ver Materia</a>
+                </div>
+                
+                <div class="materia-card">
+                    <div class="materia-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Recursos Emocionales</h3>
+                    <p>Desarrollo de habilidades para el manejo de emociones y bienestar personal.</p>
+                    <a href="Recursos_emocionales.html" class="btn-card">Ver Materia</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de videos -->
+        <section class="videos-section">
+            <h2>Video Explicativo</h2>
+            <div class="video-container">
+                <div class="video-frame">
+                    <h3>Video: Diagramas de flujo</h3>
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <p class="video-desc">Video explicativo sobre diagramas de flujo.</p>
+                </div>
+
+                <div class="video-frame">
+                    <h3>Video Short: Química</h3>
+                    <div class="video-placeholder">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <p class="video-desc">Video corto sobre Química.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM pie">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos Emocionales - CECyTEM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cabecera con navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-header">
+                <img src="cecytem.jpeg" alt="Logo CECyTEM">
+                <div>
+                    <h1>CECyTEM Plantel Cuautitlán</h1>
+                    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México</p>
+                </div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                    <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                    <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                    <li><a href="Quimica.html">Química</a></li>
+                    <li><a href="Recursos_emocionales.html" class="active">Recursos Emocionales</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contador de visitantes y fecha/hora -->
+    <div class="info-bar">
+        <div class="container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span id="fecha-hora"></span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-users"></i>
+                <span id="contador-visitas">Visitante: 2</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal de la materia -->
+    <main class="container">
+        <section class="materia-header">
+            <h1>Recursos Emocionales</h1>
+            <p class="materia-subtitle">Desarrollo de habilidades para el manejo de emociones, autoconocimiento, inteligencia emocional y bienestar personal.</p>
+        </section>
+
+        <!-- Navegación rápida por temas -->
+        <section class="temas-rapidos">
+            <h2><i class="fas fa-bolt"></i> Acceso Rápido a Temas</h2>
+            <div class="temas-grid">
+                <a href="#introduccion-emocional" class="tema-rapido">
+                    <i class="fas fa-heart"></i>
+                    <span>Inteligencia Emocional</span>
+                </a>
+                <a href="#autoconocimiento" class="tema-rapido">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Autoconocimiento</span>
+                </a>
+                <a href="#manejo-emociones" class="tema-rapido">
+                    <i class="fas fa-brain"></i>
+                    <span>Manejo de Emociones</span>
+                </a>
+                <a href="#autoestima" class="tema-rapido">
+                    <i class="fas fa-star"></i>
+                    <span>Autoestima</span>
+                </a>
+                <a href="#comunicacion-asertiva" class="tema-rapido">
+                    <i class="fas fa-comments"></i>
+                    <span>Comunicación Asertiva</span>
+                </a>
+                <a href="#estres-ansiedad" class="tema-rapido">
+                    <i class="fas fa-wind"></i>
+                    <span>Manejo de Estrés</span>
+                </a>
+                <a href="#relaciones-interpersonales" class="tema-rapido">
+                    <i class="fas fa-handshake"></i>
+                    <span>Relaciones Interpersonales</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Temas Principales con enlaces internos -->
+        <section class="content-section">
+            <h2>Temas Principales</h2>
+            
+            <div class="temas-lista">
+                <!-- Inteligencia Emocional -->
+                <div class="tema-item" id="introduccion-emocional">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-heart"></i> Inteligencia Emocional</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la Inteligencia Emocional?</h4>
+                            <p>Capacidad para reconocer, comprender y manejar nuestras propias emociones y las de los demás, utilizando esta información para guiar nuestro pensamiento y comportamiento.</p>
+                            
+                            <h4>Componentes de la Inteligencia Emocional (Daniel Goleman):</h4>
+                            <ul>
+                                <li><strong>Autoconocimiento:</strong> Reconocer las propias emociones</li>
+                                <li><strong>Autocontrol:</strong> Manejar las emociones apropiadamente</li>
+                                <li><strong>Automotivación:</strong> Dirigir las emociones hacia objetivos</li>
+                                <li><strong>Empatía:</strong> Reconocer emociones en los demás</li>
+                                <li><strong>Habilidades sociales:</strong> Manejar relaciones efectivamente</li>
+                            </ul>
+                            
+                            <div class="tema-recursos">
+                                <h4>Recursos adicionales:</h4>
+                                <a href="https://es.wikipedia.org/wiki/Inteligencia_emocional" target="_blank" class="recurso-link">
+                                    <i class="fas fa-external-link-alt"></i> Wikipedia - Inteligencia Emocional
+                                </a>
+                                <!-- Espacio para imagen relacionada -->
+                                <div class="tema-imagen">
+                                    <img src="recursos2.jpeg" alt="Inteligencia Emocional">
+                                    <p class="imagen-desc">Representación de los componentes de la inteligencia emocional</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Autoconocimiento -->
+                <div class="tema-item" id="autoconocimiento">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-user-circle"></i> Autoconocimiento y Autoconciencia</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es el autoconocimiento?</h4>
+                            <p>Proceso de exploración y comprensión de uno mismo: emociones, pensamientos, valores, fortalezas, debilidades y patrones de comportamiento.</p>
+                            
+                            <h4>Beneficios del autoconocimiento:</h4>
+                            <ul>
+                                <li>Mejora la toma de decisiones</li>
+                                <li>Facilita el establecimiento de metas realistas</li>
+                                <li>Permite relaciones más auténticas</li>
+                                <li>Aumenta la resiliencia emocional</li>
+                                <li>Promueve el crecimiento personal</li>
+                            </ul>
+                            
+                            <h4>Técnicas para el autoconocimiento:</h4>
+                            <ul>
+                                <li><strong>Diario emocional:</strong> Registro diario de emociones y pensamientos</li>
+                                <li><strong>Meditación mindfulness:</strong> Observación sin juicio</li>
+                                <li><strong>Feedback:</strong> Pedir opiniones a personas de confianza</li>
+                                <li><strong>Test psicológicos:</strong> Herramientas como MBTI, test de fortalezas</li>
+                                <li><strong>Autoreflexión:</strong> Tiempo para pensar sobre experiencias</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Actividad realizada:</h4>
+                                <div class="work-sample">
+                                    <h5>Diario emocional de una semana</h5>
+                                    <p>Registro diario de emociones, situaciones desencadenantes y reacciones para identificar patrones.</p>
+                                    <!-- Espacio para foto del trabajo -->
+                                    <div class="work-image">
+                                        <img src="recursos.jpeg" alt="tabla">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manejo de Emociones -->
+                <div class="tema-item" id="manejo-emociones">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-brain"></i> Manejo y Regulación Emocional</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la regulación emocional?</h4>
+                            <p>Proceso por el cual influimos en qué emociones tenemos, cuándo las tenemos y cómo las experimentamos y expresamos.</p>
+                            
+                            <h4>Estrategias para el manejo emocional:</h4>
+                            <ul>
+                                <li><strong>Identificación:</strong> Nombrar la emoción que se está sintiendo</li>
+                                <li><strong>Aceptación:</strong> Permitir la emoción sin juzgarla</li>
+                                <li><strong>Respiración consciente:</strong> Técnica para calmar el sistema nervioso</li>
+                                <li><strong>Reestructuración cognitiva:</strong> Cambiar pensamientos negativos</li>
+                                <li><strong>Tiempo fuera:</strong> Alejarse temporalmente de la situación</li>
+                                <li><strong>Expresión saludable:</strong> Encontrar formas constructivas de expresar emociones</li>
+                            </ul>
+
+                <!-- Autoestima -->
+                <div class="tema-item" id="autoestima">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-star"></i> Autoestima y Autovaloración</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la autoestima?</h4>
+                            <p>Valoración que hacemos de nosotros mismos basada en nuestros pensamientos, sentimientos, sensaciones y experiencias a lo largo de la vida.</p>
+                            
+                            <h4>Componentes de la autoestima:</h4>
+                            <ul>
+                                <li><strong>Autoimagen:</strong> Cómo nos vemos a nosotros mismos</li>
+                                <li><strong>Autovaloración:</strong> Cómo nos valoramos</li>
+                                <li><strong>Autoaceptación:</strong> Aceptarnos con virtudes y defectos</li>
+                                <li><strong>Autorrespeto:</strong> Cuidar de nuestras necesidades</li>
+                            </ul>
+                            
+                            <h4>Estrategias para fortalecer la autoestima:</h4>
+                            <ul>
+                                <li>Identificar y desafiar pensamientos negativos</li>
+                                <li>Establecer metas realistas y alcanzables</li>
+                                <li>Practicar el autocuidado físico y emocional</li>
+                                <li>Celebrar logros y progresos, por pequeños que sean</li>
+                                <li>Rodearse de personas que nos valoran</li>
+                                <li>Aprender a aceptar cumplidos</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto realizado:</h4>
+                                <div class="work-sample">
+                                    <h5>Árbol de fortalezas personales</h5>
+                                    <p>Identificación y representación gráfica de las fortalezas, habilidades y cualidades personales.</p>
+                                    <!-- Espacio para foto del proyecto -->
+                                    <div class="work-image">
+                                        <img src="recursos3.jpeg" alt="Árbol de fortalezas">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comunicación Asertiva -->
+                <div class="tema-item" id="comunicacion-asertiva">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-comments"></i> Comunicación Asertiva</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es la asertividad?</h4>
+                            <p>Habilidad para expresar sentimientos, opiniones y necesidades de manera clara, directa y respetuosa, sin violar los derechos de los demás.</p>
+                            
+                            <h4>Estilos de comunicación:</h4>
+                            <ul>
+                                <li><strong>Pasivo:</strong> No expresar necesidades, priorizar a otros</li>
+                                <li><strong>Agresivo:</strong> Expresar necesidades violando derechos ajenos</li>
+                                <li><strong>Pasivo-agresivo:</strong> Expresión indirecta de desacuerdo</li>
+                                <li><strong>Asertivo:</strong> Expresión clara y respetuosa</li>
+                            </ul>
+                            
+                            <h4>Técnicas de comunicación asertiva:</h4>
+                            <ul>
+                                <li><strong>Mensaje "Yo":</strong> "Me siento... cuando... porque... me gustaría..."</li>
+                                <li><strong>Disco rayado:</strong> Repetir el mensaje de manera calmada</li>
+                                <li><strong>Banco de niebla:</strong> Aceptar parte de la crítica sin ceder</li>
+                                <li><strong>Aplazamiento asertivo:</strong> "Necesito tiempo para pensarlo"</li>
+                                <li><strong>Pregunta asertiva:</strong> Pedir clarificación respetuosamente</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manejo de Estrés y Ansiedad -->
+                <div class="tema-item" id="estres-ansiedad">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-wind"></i> Manejo de Estrés y Ansiedad</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué es el estrés?</h4>
+                            <p>Respuesta del organismo ante demandas o amenazas percibidas. Puede ser positivo (eustrés) o negativo (distrés).</p>
+                            
+                            <h4>Síntomas del estrés:</h4>
+                            <ul>
+                                <li><strong>Físicos:</strong> Dolor de cabeza, tensión muscular, fatiga</li>
+                                <li><strong>Emocionales:</strong> Irritabilidad, ansiedad, tristeza</li>
+                                <li><strong>Cognitivos:</strong> Dificultad para concentrarse, olvidos</li>
+                                <li><strong>Conductuales:</strong> Cambios en apetito, sueño, aislamiento</li>
+                            </ul>
+                            
+                            <h4>Técnicas para manejar el estrés:</h4>
+                            <ul>
+                                <li><strong>Respiración diafragmática:</strong> Calmar el sistema nervioso</li>
+                                <li><strong>Relajación muscular progresiva:</strong> Tensar y relajar músculos</li>
+                                <li><strong>Mindfulness:</strong> Atención plena en el presente</li>
+                                <li><strong>Gestión del tiempo:</strong> Priorización y organización</li>
+                                <li><strong>Ejercicio físico regular:</strong> Liberación de endorfinas</li>
+                                <li><strong>Hobbies y actividades placenteras:</strong> Fuentes de disfrute</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Relaciones Interpersonales -->
+                <div class="tema-item" id="relaciones-interpersonales">
+                    <div class="tema-header">
+                        <h3><i class="fas fa-handshake"></i> Relaciones Interpersonales Saludables</h3>
+                    </div>
+                    <div class="tema-contenido">
+                        <div class="tema-info">
+                            <h4>¿Qué son las relaciones saludables?</h4>
+                            <p>Interacciones basadas en respeto mutuo, confianza, honestidad, apoyo y comunicación abierta.</p>
+                            
+                            <h4>Características de relaciones saludables:</h4>
+                            <ul>
+                                <li>Respeto por la individualidad y límites</li>
+                                <li>Comunicación abierta y honesta</li>
+                                <li>Confianza y lealtad</li>
+                                <li>Apoyo mutuo en momentos difíciles</li>
+                                <li>Resolución constructiva de conflictos</li>
+                                <li>Espacio para el crecimiento individual</li>
+                            </ul>
+                            
+                            <h4>Señales de alerta en relaciones:</h4>
+                            <ul>
+                                <li>Control y celos excesivos</li>
+                                <li>Manipulación emocional</li>
+                                <li>Falta de respeto a límites</li>
+                                <li>Comunicación basada en críticas constantes</li>
+                                <li>Desigualdad en el poder o toma de decisiones</li>
+                            </ul>
+                            
+                            <div class="trabajo-realizado">
+                                <h4>Proyecto final:</h4>
+                                <div class="work-sample">
+                                    <!-- Espacio para foto del proyecto -->
+                                    <div class="work-image">
+                                        <img src="recursos5.jpeg" alt="Proyecto relaciones saludables">
+                                    </div>
+                                    <a href="#" class="pdf-link">
+                                        <i class="fas fa-file-pdf"></i> Ver informe de reflexión personal
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de recursos adicionales -->
+        <section class="external-links">
+            <h2>Recursos Adicionales y Enlaces Externos</h2>
+            <div class="content-card">
+                <h3><i class="fas fa-external-link-alt"></i> Recursos de Apoyo Emocional</h3>
+                <ul>
+                    <li>
+                        <a href="https://www.who.int/es/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank">
+                            <i class="fas fa-heartbeat"></i>
+                            <span>OMS - Salud Mental</span>
+                        </a>
+                        <p>Información sobre salud mental y bienestar emocional de la Organización Mundial de la Salud.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.apa.org/topics" target="_blank">
+                            <i class="fas fa-brain"></i>
+                            <span>American Psychological Association</span>
+                        </a>
+                        <p>Recursos y artículos sobre psicología y bienestar emocional.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.gob.mx/salud/articulos/salud-mental-206237" target="_blank">
+                            <i class="fas fa-hands-helping"></i>
+                            <span>Secretaría de Salud - Salud Mental</span>
+                        </a>
+                        <p>Recursos y programas de salud mental en México.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.teladoc.com/es-mx/salud-mental/" target="_blank">
+                            <i class="fas fa-headset"></i>
+                            <span>Líneas de Apoyo Emocional</span>
+                        </a>
+                        <p>Información sobre líneas de ayuda psicológica disponibles.</p>
+                    </li>
+                    <li>
+                        <a href="https://www.mindful.org/meditation/mindfulness-getting-started/" target="_blank">
+                            <i class="fas fa-spa"></i>
+                            <span>Mindful - Prácticas de Mindfulness</span>
+                        </a>
+                        <p>Recursos para comenzar con la meditación y mindfulness.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Video TikTok -->
+       <section class="videos-section">
+    <h2><i class="fab fa-tiktok"></i> Video TikTok sobre Bienestar Emocional</h2>
+    <div class="video-frame">
+        <h3>Consejos para el cuidado emocional</h3>
+        <div class="tiktok-container">
+            <!-- Reemplaza ESTE ENLACE con tu URL real de TikTok -->
+            <a href="https://vt.tiktok.com/ZS55G6p7w/" target="_blank" class="btn-tiktok">
+                <i class="fab fa-tiktok"></i> Ver mi video en TikTok
+            </a>
+            <p><small>Haz clic para ver un video sobre bienestar emocional en TikTok</small></p>
+        </div>
+    </div>
+</section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="cecytem.jpeg" alt="Logo CECyTEM footer">
+                    <h3>CECyTEM Plantel Cuautitlán</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Materias</h4>
+                    <ul>
+                        <li><a href="Ciencias_sociales.html">Ciencias Sociales</a></li>
+                        <li><a href="Cultura_digital.html">Cultura Digital</a></li>
+                        <li><a href="Diseña_sistemas.html">Diseña Sistemas</a></li>
+                        <li><a href="Quimica.html">Química</a></li>
+                        <li><a href="Recursos_emocionales.html">Recursos Emocionales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <p>Proyecto escolar - Materias cursadas</p>
+                    <p>Carrera: Programación</p>
+                    <p>Semestre: Segundo semestre</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CECyTEM Plantel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
